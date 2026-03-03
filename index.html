@@ -3,10 +3,386 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=], initial-scale=1.0">
-    <title>Pegue e Monte</title>
+    <title>Decoração Pegue e Monte | [Sua Marca]</title>
+    <meta
+      name="description"
+      content="Aluguel de decoração pegue e monte com kits prontos, fáceis de montar e perfeitos para fotos. Atendimento rápido pelo WhatsApp."
+    />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container topbar__content">
+        <span>✨ Kits prontos para aniversários, chá revelação e comemorações</span>
+        <a class="topbar__link" href="#contato">Falar agora</a>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__content">
+        <a href="#inicio" class="brand">
+          <span class="brand__logo">🎈</span>
+          <span class="brand__text">
+            <strong>[Sua Marca]</strong>
+            <small>Decoração pegue e monte</small>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#diferenciais">Diferenciais</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <a class="btn btn--primary header__cta" href="#contato">Pedir orçamento</a>
+
+        <button class="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+
+      <!-- Menu mobile -->
+      <div class="mobileMenu" hidden>
+        <div class="container mobileMenu__content">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#diferenciais">Diferenciais</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+          <a class="btn btn--primary" href="#contato">Pedir orçamento</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main id="inicio">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__text">
+            <p class="pill">💗 Pastel • Fofo • Fácil de montar</p>
+            <h1>Decoração <span class="highlight">pegue e monte</span> para festas inesquecíveis</h1>
+            <p class="subtitle">
+              Kits prontos, lindos para fotos e com montagem simples. Perfeito para aniversários,
+              chá revelação, mesversário e comemorações.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#catalogo">Ver kits</a>
+              <a class="btn btn--ghost" href="#como-funciona">Como funciona</a>
+            </div>
+
+            <ul class="hero__bullets">
+              <li>✅ Manual de montagem incluso</li>
+              <li>✅ Retirada/Entrega em <strong>[Sua cidade]</strong></li>
+              <li>✅ Atendimento rápido no WhatsApp</li>
+            </ul>
+          </div>
+
+          <div class="hero__card" aria-label="Foto destaque do kit">
+            <div class="hero__image">
+              <!-- Troque por uma imagem real depois -->
+              <div class="imagePlaceholder">
+                <span>📷 Foto do Kit</span>
+                <small>(coloque uma imagem aqui)</small>
+              </div>
+            </div>
+
+            <div class="hero__mini">
+              <div class="miniCard">
+                <strong>+ de 30 temas</strong>
+                <small>Kits completos</small>
+              </div>
+              <div class="miniCard">
+                <strong>Montagem fácil</strong>
+                <small>Passo a passo</small>
+              </div>
+              <div class="miniCard">
+                <strong>Orçamento rápido</strong>
+                <small>No WhatsApp</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__wave" aria-hidden="true"></div>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="catalogo" class="section">
+        <div class="container">
+          <header class="section__header">
+            <h2>Catálogo de kits</h2>
+            <p>Escolha seu tema favorito e peça orçamento com disponibilidade e valores.</p>
+          </header>
+
+          <div class="grid">
+            <!-- Card kit -->
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🎀 Kit Princesa</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Princesa</h3>
+                <p class="muted">Ideal para aniversários delicados e fotos.</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🦁 Kit Safari</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Safari</h3>
+                <p class="muted">Cores alegres e composição marcante.</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🌸 Kit Jardim</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Jardim Encantado</h3>
+                <p class="muted">Pastéis, flores e um toque mágico.</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🧸 Kit Ursinho</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Ursinho</h3>
+                <p class="muted">Fofo e aconchegante (mesversário também!).</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🦋 Kit Borboletas</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Borboletas</h3>
+                <p class="muted">Leve, delicado e super fotogênico.</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <div class="imagePlaceholder small">🎈 Kit Candy</div>
+              </div>
+              <div class="card__body">
+                <h3>Kit Candy Colors</h3>
+                <p class="muted">O clássico pastel que combina com tudo.</p>
+                <div class="card__row">
+                  <span class="price">a partir de <strong>R$ ___</strong></span>
+                  <a class="link" href="#contato">Ver detalhes</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Como funciona -->
+      <section id="como-funciona" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2>Como funciona</h2>
+            <p>Prático, rápido e sem complicação.</p>
+          </header>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step__icon">1</div>
+              <h3>Escolha o tema</h3>
+              <p class="muted">Você escolhe o kit do catálogo e a data da festa.</p>
+            </div>
+            <div class="step">
+              <div class="step__icon">2</div>
+              <h3>Retire ou receba</h3>
+              <p class="muted">Combinamos retirada ou entrega em <strong>[Sua cidade]</strong>.</p>
+            </div>
+            <div class="step">
+              <div class="step__icon">3</div>
+              <h3>Monte e aproveite</h3>
+              <p class="muted">Vai com manual de montagem e dicas para ficar perfeito.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Diferenciais -->
+      <section id="diferenciais" class="section">
+        <div class="container">
+          <header class="section__header">
+            <h2>Por que escolher a gente</h2>
+            <p>Detalhes que fazem a diferença na sua festa.</p>
+          </header>
+
+          <div class="features">
+            <div class="feature">
+              <h3>✨ Visual lindo para fotos</h3>
+              <p class="muted">Kits pensados para ficar incrível em qualquer ambiente.</p>
+            </div>
+            <div class="feature">
+              <h3>🧩 Montagem fácil</h3>
+              <p class="muted">Manual simples + organização das peças por etapa.</p>
+            </div>
+            <div class="feature">
+              <h3>💬 Atendimento rápido</h3>
+              <p class="muted">Orçamento e disponibilidade diretamente pelo WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="ctaBox">
+            <div>
+              <h3>Quer um kit do jeitinho da sua festa?</h3>
+              <p class="muted">Chama no WhatsApp e a gente te ajuda a escolher 💗</p>
+            </div>
+            <a class="btn btn--primary" href="#contato">Pedir orçamento</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Depoimentos -->
+      <section id="depoimentos" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2>Depoimentos</h2>
+            <p>Quem alugou, amou 🥰</p>
+          </header>
+
+          <div class="testimonials">
+            <article class="testimonial">
+              <p>“Ficou perfeito! A montagem foi super tranquila e as fotos ficaram lindas.”</p>
+              <span class="muted">— Ana, aniversário de 1 ano</span>
+            </article>
+            <article class="testimonial">
+              <p>“A decoração chegou organizada e com manual. Atendimento rápido e atencioso.”</p>
+              <span class="muted">— Bruna, chá revelação</span>
+            </article>
+            <article class="testimonial">
+              <p>“Tema candy ficou a coisa mais fofa! Já quero reservar o próximo.”</p>
+              <span class="muted">— Carol, mesversário</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section id="contato" class="section">
+        <div class="container">
+          <header class="section__header">
+            <h2>Contato e orçamento</h2>
+            <p>Me conte a data, o tema e o local da festa que eu te respondo rapidinho.</p>
+          </header>
+
+          <div class="contact">
+            <div class="contact__box">
+              <h3>Fale no WhatsApp</h3>
+              <p class="muted">Clique no botão e envie uma mensagem com:</p>
+              <ul class="list">
+                <li>📅 Data da festa</li>
+                <li>🎀 Tema desejado</li>
+                <li>📍 Bairro/Cidade</li>
+              </ul>
+
+              <!-- Coloque seu link real do WhatsApp depois -->
+              <a
+                class="btn btn--whats"
+                href="https://wa.me/55SEUNUMEROAQUI"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                💬 Chamar no WhatsApp
+              </a>
+
+              <p class="muted tiny">
+                *Troque “SEUNUMEROAQUI” pelo seu número no link.
+              </p>
+            </div>
+
+            <div class="contact__box">
+              <h3>Redes sociais</h3>
+              <p class="muted">Se preferir, me chama no Instagram:</p>
+              <a class="link" href="#" target="_blank" rel="noopener noreferrer">
+                @sua_marca_aqui
+              </a>
+
+              <div class="divider"></div>
+
+              <h3>Local</h3>
+              <p class="muted">Atendemos em <strong>[Sua cidade]</strong> e região.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> [Sua Marca]. Todos os direitos reservados.</p>
+        <div class="footer__links">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a class="floatWhats" href="https://wa.me/55SEUNUMEROAQUI" target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp">
+      💬
+    </a>
+
+    <script>
+      // Ano no rodapé
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Menu mobile simples
+      const btn = document.querySelector(".menuBtn");
+      const mobile = document.querySelector(".mobileMenu");
+
+      btn.addEventListener("click", () => {
+        const isOpen = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", String(!isOpen));
+        mobile.hidden = isOpen;
+      });
+
+      // Fecha o menu ao clicar em um link
+      mobile.querySelectorAll("a").forEach((a) =>
+        a.addEventListener("click", () => {
+          btn.setAttribute("aria-expanded", "false");
+          mobile.hidden = true;
+        })
+      );
+    </script>
 </body>
 </html>
