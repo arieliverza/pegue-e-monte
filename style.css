@@ -568,3 +568,12 @@ img {
       #ffe6a7
     );
 }
+
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #ffe6f0;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 4px;
+}
